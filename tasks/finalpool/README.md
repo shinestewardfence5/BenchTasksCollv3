@@ -1,3 +1,3 @@
 # Final Pool
 
-Implemented tasks are collected under `tasks/finalpool/`.
+Implemented tasks aggregated under tasks/finalpool/.
